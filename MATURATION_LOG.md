@@ -1,0 +1,1 @@
+- 2026-12-06: Added comprehensive unit test suite covering security policy evaluation, request proxy handling, and tamper-evident audit logging verification.
